@@ -27,6 +27,8 @@ public List<node_data> shortestPath(int src, int dest) returns the the shortest 
 public List<node_data> TSP(List<Integer> targets) computes a relatively short path which visit each node in the targets List.
 as you can visit a node more than once, and there is no need to return to source node.
 
+private boolean firmlyConnected(List<Integer> targets) this method checks if the list containing int whom represents nodes represent a connected graph returns true if connected
+
 ### _****note****_  
 can"t insert a list with the same nodes nexto each other for example [4,4,1,3,1,5] is not valid but [4,5,6,2,4] is ok.
 
